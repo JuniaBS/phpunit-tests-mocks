@@ -1,2 +1,17 @@
-# phpunit-tests-mocks
-Projeto desenvolvido para prática de testes automatizados em PHP utilizando PHPUnit, abordando conceitos como mocks, data providers, tratamento de exceções e callbacks em testes.
+# PHPUnit Tests with Mocks
+
+Projeto desenvolvido para prática de testes automatizados em PHP utilizando PHPUnit.
+
+## Conceitos aplicados
+
+- Testes unitários
+- Data Providers
+- Mocks
+- Exceptions
+- Callbacks em testes
+
+## Executar os testes
+
+composer install
+
+vendor/bin/phpunit --testdox
